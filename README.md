@@ -357,7 +357,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
-- <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress]
+- <img src="https://eastlune.com/favicon.svg" height="14"/> [Eastlune Ephemeris](https://github.com/obahertle-byte/eastlune-ephemeris-mcp) - Zero-dependency astronomical True Solar Time (Spencer Equation of Time + longitude), 2027 Solar Terms, and 60-Gapja Void Branch calculations
 
 <br />
 
